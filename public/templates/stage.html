@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="/styles/modal.css" />
+
+<template id="stage-template">
+  <div class="stage-block">
+    <div class="header">
+      <h3 class="stage-title"></h3>
+      <button class="more-filters more" type="button">
+        <i class="fa-solid fa-ellipsis dot-icon"></i>
+      </button>
+      <div class="stage-hidden-box">
+        <span>Сортировать по:</span>
+        <div class="filter-block">
+          <button data-value="created" class="filter-btn">Дате создания</button>
+          <button data-value="expired" class="filter-btn">
+            Планируемой дате завершения
+          </button>
+          <button data-value="name" class="filter-btn">Наименованию</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tasks"></div>
+  </div>
+</template>

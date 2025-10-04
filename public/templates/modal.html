@@ -1,0 +1,55 @@
+<link rel="stylesheet" href="/styles/modal.css" />
+
+<template id="modal-template">
+  <div class="modal-block">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <p>Изменить задачу</p>
+        <i class="fa-solid fa-xmark modal-cancel-btn"></i>
+      </div>
+      <form class="modal-body">
+        <div class="input-block">
+          <label for="task-title">Название</label>
+          <input
+            class="base-input"
+            id="task-title"
+            type="text"
+            placeholder="Название задачи"
+          />
+        </div>
+        <div class="input-block">
+          <label for="task-description">Описание</label>
+          <textarea
+            id="task-description"
+            type="text"
+            class="base-input"
+            rows="4"
+            placeholder="Описание задачи"
+          ></textarea>
+        </div>
+        <div class="input-block">
+          <label for="task-value">Дата завершения</label>
+          <input class="base-input" type="date" />
+        </div>
+        <div class="input-block">
+          <label>Текущий этап</label>
+          <select>
+            <option value="stage-1">stage-1</option>
+            <option value="stage-2">stage-2</option>
+            <option value="stage-3">stage-3</option>
+            <option value="stage-4">stage-4</option>
+          </select>
+        </div>
+        <div class="input-block">
+          <label>Прогресс</label>
+          <input id="task-value" type="range" min="0" max="100" />
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="save-btn">Сохранить</button>
+          <button type="button" class="cancel-btn">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</template>

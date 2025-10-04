@@ -1,0 +1,36 @@
+.tracker-title {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.tracker-line {
+  height: 12px;
+  border-radius: 4px;
+  background-color: #cccccc;
+}
+
+.tracker-all {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tracker-all p {
+  margin-bottom: 4px;
+}
+
+.tracker-all span {
+  color: #aaaaaa;
+  font-weight: 600;
+}
+
+.tracker-line::before {
+  content: "";
+  display: block;
+  width: var(--tracker-width, 100px); /* по умолчанию 100px */
+  height: 12px;
+  border-radius: 4px;
+  background-color: #ff6b6b;
+}

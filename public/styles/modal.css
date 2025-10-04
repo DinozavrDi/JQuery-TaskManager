@@ -1,0 +1,140 @@
+.modal-block {
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+
+.modal-inner {
+  z-index: 1001;
+  position: absolute;
+  padding: 12px 20px;
+  border-radius: 12px;
+  min-width: 300px;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.modal-header p {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-header i {
+  cursor: pointer;
+}
+
+.base-input {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  outline: none;
+}
+
+#task-value {
+  padding: none;
+  background-color: #2b67ff;
+}
+
+.modal-inner select {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  outline: none;
+}
+
+.input-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.save-btn {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2b67ff;
+  color: white;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #5383fc;
+  transition: background-color 0.1s ease-in-out;
+}
+
+.cancel-btn {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: white;
+  color: #2b67ff;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  color: #ff4f4f;
+  transition: color 0.1s ease-in-out;
+}
+
+.modal-header i:hover {
+  color: #2b67ff;
+  transition: color 0.1s ease-in-out;
+}
+#task-description {
+  resize: none;
+}
+
+#confirm-modal-block {
+  display: none;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.confirm-btn {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ff4f4f;
+  color: white;
+  cursor: pointer;
+}
+
+.confirm-btn:hover {
+  background-color: #fd3232;
+  transition: background-color 0.1s ease-in-out;
+}
+
+.confirm-modal-body {
+  display: flex;
+  gap: 12px;
+}
