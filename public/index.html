@@ -18,8 +18,16 @@
     <main class="main">
       <div id="modal"></div>
       <div id="confirm-modal"></div>
+      <div id="create-modal"></div>
       <div class="main-block">
-        <h1>Главная страница</h1>
+        <div class="main-header">
+          <h1>Главная страница</h1>
+          <button class="create-task-btn">
+            <i class="fa-solid fa-plus"></i>
+            Создать задачу
+          </button>
+        </div>
+
         <div id="app"></div>
       </div>
 
@@ -32,9 +40,17 @@
       import { loadTrackerTemplate } from "/scripts/tracker.js";
       import { loadModalTemplate } from "/scripts/modal.js";
       import { loadConfirmModalTemplate } from "/scripts/confirm-modal.js";
+      import { loadCreateModalTemplate } from "/scripts/create-modal.js";
       import store from "/scripts/store.js";
 
       await init();
+
+      (async () => {
+        const { createCreateModal } = await loadCreateModalTemplate(
+          "create-modal"
+        );
+        createCreateModal();
+      })();
 
       (async () => {
         const { createConfirmModal } = await loadConfirmModalTemplate(

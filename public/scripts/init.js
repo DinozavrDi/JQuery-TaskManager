@@ -3,6 +3,7 @@ import { taskInit } from "./task.js";
 import { stageInit } from "./stage.js";
 import { modalInit } from "./modal.js";
 import { confirmModalInit } from "./confirm-modal.js";
+import { createModalInit } from "./create-modal.js";
 
 export async function init() {
   // Загрузка задач и стадии в хранилище
@@ -28,5 +29,6 @@ export async function init() {
   taskInit();
   modalInit();
   stageInit();
+  createModalInit();
   confirmModalInit();
 }
